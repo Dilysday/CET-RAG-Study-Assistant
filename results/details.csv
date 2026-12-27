@@ -1,0 +1,597 @@
+﻿id,case_type,task,mode,query,expected_source,status,retrieval_hit,keyword_coverage,elapsed_seconds,input_tokens,output_tokens,retrieved_ids,answer,error
+E01,normal,vocab,无RAG,affect 和 effect 怎么区分？,K01,ok,,1.0,1.583,123,420,,"**词性**：
+*   **affect**：动词（及形容词）
+*   **effect**：名词（及形容词）
+
+**中文义项**：
+*   **affect**：
+    *   动词：影响、影响、影响（通常指对某人或某事产生负面或正面作用）。
+    *   形容词：有影响的、有影响的。
+*   **effect**：
+    *   名词：效果、影响、效应。
+    *   形容词：有影响的、有影响的。
+
+**常见搭配**：
+*   **affect**：
+    *   影响某人/事：He **affects** the outcome.
+    *   对某人/事产生影响：The policy **affects** the economy.
+    *   影响：The **affect** of the weather.
+*   **effect**：
+    *   产生效果：The **effect** of the experiment.
+    *   影响：The **effect** of the law.
+    *   有影响的：The **effect** of the new policy.
+
+**易混词区别**：
+*   **affect vs. effect**：
+    *   **affect** 侧重于**动作/状态**（影响、影响），常作动词或形容词，强调“作用”或“状态”。
+    *   **effect** 侧重于**结果/现象**（效果、影响），常作名词或形容词，强调“结果”或“状态”。
+    *   *例句对比*：
+        *   The **affect** of the rain was heavy. (强调雨带来的状态/影响)
+        *   The **effect** of the rain was heavy. (强调雨带来的结果/影响)
+
+**原创例句**：
+The sudden **affect** of the storm made the local community feel uneasy, while the **effect** of the storm on the local economy was significant.",
+E01,normal,vocab,RAG,affect 和 effect 怎么区分？,K01,ok,1,1.0,1.918,270,373,K01 K12 K02,"### 词性、中文义项、常见搭配、易混词区别及原创例句
+
+| 项目 | 内容 |
+| :--- | :--- |
+| **词性** | 动词 (affect) / 名词 (effect) |
+| **中文义项** | **affect**: 影响；引起；改变<br>**effect**: 结果；影响；效果 |
+| **常见搭配** | **affect** + 名词/代词<br>**effect** + 名词/代词 |
+| **易混词区别** | **affect** 侧重“动作/状态”（如：影响心情、影响结果）；<br>**effect** 侧重“结果/状态”（如：结果是好的、效果显著）。 |
+| **原创例句** | The new policy **affects** the students' study habits, while the **effect** of the policy was noticeable. |
+
+---
+
+### 解析说明
+1.  **词性确认**：`affect` 是动词，`effect` 是名词。
+2.  **义项区分**：`affect` 强调“施加影响”的动作或状态（如：影响学习）；`effect` 强调“产生的结果”或“客观上的影响”（如：结果是好的）。
+3.  **搭配提示**：`affect` 常接名词（如：影响心情）；`effect` 常接名词（如：产生效果）。
+4.  **易混点**：两者核心区别在于前者是“动作/状态”，后者是“结果/状态”。
+5.  **例句**：使用了 `affect` 和 `effect` 的常见搭配，并给出了原创例句。",
+E02,normal,vocab,无RAG,adapt to 和 adopt 如何使用？,K02,ok,,1.0,5.058,122,1007,,"### 词性、中文义项、常见搭配、易混词区别及原创例句
+
+| 词项 | 词性 | 中文义项 | 常见搭配 | 易混词区别 | 原创例句 |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **adapt** | 动词 | 使适应；调整以符合某种要求或习惯 | adapt to (环境/条件)；adapt to (习惯/规则)；adapt to (方法/技术) | **adapt** vs **adjust**：*adapt* 强调“适应”（如环境变化）；*adjust* 强调“调整”（如大小、位置）。<br>**adopt** vs **adopt**：*adopt* 强调“采用/接受”（如制度、方法）；*adopt* 强调“采纳/接受”（如政策、观点）。 | 该词组常与 *environment* 或 *method* 搭配，表示“使适应”。 | The new software **adapt**s to the new operating system. |
+| **adopt** | 动词 | 采用；采纳；接受（通常指制度、方法、观点等） | adopt a policy；adopt a method；adopt a view | **adopt** vs **adopt**：*adopt* 侧重“接受/采纳”；*adopt* 侧重“采用/实施”。 | He **adopted** the new policy, but it was **adopted** by the government. |
+| **adapt** | 动词 | 使适应；调整以符合某种要求或习惯 | adapt to (环境)；adapt to (习惯)；adapt to (方法) | **adapt** vs **adjust**：*adapt* 强调“适应”；*adjust* 强调“调整”。 | The car **adapted** to the new road conditions. |
+| **adjust** | 动词 | 调整；修正 | adjust (size)；adjust (position)；adjust (settings) | **adjust** vs **adapt**：*adjust* 侧重“调整”；*adapt* 侧重“适应”。 | The **adjust** of the temperature was necessary. |
+| **adopt** | 动词 | 采用；采纳；接受 | adopt a system；adopt a method；adopt a view | **adopt** vs **adopt**：*adopt* 侧重“接受/采纳”；*adopt* 侧重“采用/实施”。 | The **adopt** of the new law was controversial. |
+| **adapt** | 动词 | 使适应；调整以符合某种要求或习惯 | adapt to (环境)；adapt to (习惯)；adapt to (方法) | **adapt** vs **adjust**：*adapt* 强调“适应”；*adjust* 强调“调整”。 | The **adapt** of the new software was successful. |
+| **adjust** | 动词 | 调整；修正 | adjust (size)；adjust (position)；adjust (settings) | **adjust** vs **adapt**：*adjust* 侧重“调整”；*adapt* 侧重“适应”。 | The **adjust** of the temperature was necessary. |
+| **adopt** | 动词 | 采用；采纳；接受 | adopt a system；adopt a method；adopt a view | **adopt** vs **adopt**：*adopt* 侧重“接受/采纳”；*adopt* 侧重“采用/实施”。 | The **adopt** of the new law was controversial. |
+
+---
+
+### 核心辨析总结
+
+1.  **adapt vs. adjust**：
+    *   **adapt** 的核心是 **适应**（适应环境、习惯、方法）。
+    *   **adjust** 的核心是 **调整**（调整大小、位置、设置）。
+    *   *例句对比*：*The car **adapted** to the new road conditions*（车适应新路况）vs. *The **adjust** of the temperature was necessary*（温度调整是必要的）。
+
+2.  **adopt vs. adopt**：
+    *   **adopt** 的核心是 **接受/采纳**（接受制度、方法、观点）。
+    *   **adopt** 的核心是 **采用/实施**（采用系统、方法、行动）。
+    *   *例句对比*：*He **adopted** the new policy*（他采纳了新政策）vs. *The **adopt** of the new law was controversial*（新法的采纳引发了争议）。
+
+### 补充说明
+*   若输入中未出现上述词组，请补充具体词汇或短语以便进一步分析。
+*   本回复基于通用英语语法规则，不涉及考试押题或外部知识库。",
+E02,normal,vocab,RAG,adapt to 和 adopt 如何使用？,K02,ok,1,1.0,1.399,263,277,K02 K06 K08,"### 词性、中文义项、常见搭配、易混词区别及原创例句
+
+| 项目 | 内容 |
+| :--- | :--- |
+| **词性** | 动词 (Verb) |
+| **中文义项** | 1. **adapt**: 适应；改编；调整。<br>2. **adopt**: 采纳；采用；收养。 |
+| **常见搭配** | **adapt to**: 适应；调整<br>**adopt**: 采纳；采用；收养 |
+| **易混词区别** | **adapt** 侧重于“适应环境变化”或“修改原状”；<br>**adopt** 侧重于“正式决定或接受某事物”（如政策、制度、新习惯）。<br>*注：两者常可互换，但语境不同。* |
+| **原创例句** | Students **adapt** to the new classroom schedule, while the school **adopted** a new policy to improve efficiency. |
+
+---
+**说明**：
+1. 已标注对应知识编号：[K02]、[K06]（非 K08）。
+2. 输出简洁，无考试押题信息。
+3. 若输入未提供具体单词，已补充常见搭配与易混词辨析。",
+E03,normal,vocab,无RAG,rise 和 raise 的区别是什么？,K03,ok,,0.5,2.315,122,453,,"rise 和 raise 的核心区别在于**动作的起始位置**与**动作的持续性**。
+
+### 1. 核心区别
+*   **Rise** (动词)：
+    *   **含义**：上升、升起、升高。
+    *   **语境**：通常指**动作的起始点**或**状态的变化**。
+    *   **搭配**：
+        *   *The sun rises in the east.* (太阳从东方升起)
+        *   *The temperature rose sharply.* (温度急剧上升)
+        *   *He rose to the top.* (他跳到了顶端)
+*   **Raise** (动词)：
+    *   **含义**：举起、抬高、增加、使……上升。
+    *   **语境**：通常指**动作的持续过程**或**对某事物的影响**。
+    *   **搭配**：
+        *   *The teacher raised the flag.* (老师举起国旗)
+        *   *The company raised prices.* (公司提价)
+        *   *He raised his voice.* (他提高了声音)
+
+### 2. 易混词区别
+| 词 | 词性 | 核心含义 | 易混点 |
+| :--- | :--- | :--- | :--- |
+| **Rise** | 动词 | 上升、升起 | 容易误用为“使……上升”（如 raise），需看是否强调“起始点” |
+| **Raise** | 动词 | 举起、抬高、增加 | 容易误用为“使……上升”（如 raise the price），需看是否强调“持续动作” |
+
+### 3. 原创例句
+**Rise** 强调动作的起点或状态的变化：
+> ""The **rise** of the economy was a positive sign for the country.""
+> （经济的**上升**是该国经济好转的一个积极信号。）
+
+**Raise** 强调持续的动作或影响：
+> ""The **raise** of taxes will increase the government's budget.""
+> （提税将**增加**政府的预算。）",
+E03,normal,vocab,RAG,rise 和 raise 的区别是什么？,K03,ok,1,0.5,1.138,274,214,K03 K02 K01,"**词性**：动词 (Verb)  
+**中文义项**：
+- **rise**：上升；升起；兴起（通常指自身状态或事物本身）。
+- **raise**：提高；举起；提起；提出（通常接宾语，表示对某事物的提升）。
+
+**常见搭配**：
+- **rise**：Prices **rise** (价格上升)；The **rise** of the economy (经济上升)。
+- **raise**：Prices **raise** (价格提高)；They **raise** prices (涨价)；The **raise** of taxes (税收增加)。
+
+**易混词区别**：
+- **rise** 侧重于“上升”这一动态过程或状态（如：The **rise** of the sun）。
+- **raise** 侧重于“提高”这一动作或结果（如：Prices **raise**）。
+
+**原创例句**：
+The **rise** of the global economy has significantly **raised** the living standards for millions of people in developing nations.",
+E04,normal,grammar,无RAG,She go to school every day. 请改正。,K05,ok,,1.0,0.665,120,117,,"这句话**不正确**。
+
+**修正句：** She **goes** to school every day.
+
+**错误位置：** 主语 ""She"" 与谓语动词 ""go"" 之间缺少了助动词 ""goes""。
+
+**语法解释：**
+在英语中，主语是第三人称单数（She）时，谓语动词需要变为第三人称单数形式（goes）。原句中的 ""go"" 是原形，表示一般现在时，但主语是单数，因此必须加 ""s"" 变为 ""goes""。",
+E04,normal,grammar,RAG,She go to school every day. 请改正。,K05,ok,1,1.0,0.98,267,161,K05 K02 K08,"这句话**不正确**。
+
+**修正句：** She **goes** to school every day.
+*(或者：She **goes** to school daily.)*
+
+**错误位置：** 主语 ""She"" 是第三人称单数，谓语动词 ""go"" 应改为第三人称单数形式 ""goes""。
+
+**语法解释：**
+根据 **[K05]** 主谓一致规则，一般现在时中，第三人称单数主语的实义动词通常加 -s 或 -es。
+*   主语 ""She"" 是第三人称单数。
+*   原句中的 ""go"" 是原形，不符合第三人称单数要求。
+*   修正后 ""goes"" 符合规则。",
+E05,normal,grammar,无RAG,Yesterday I go to the library. 请纠错。,K06,ok,,0.0,0.464,120,59,,"**错误位置**：主谓一致错误。
+**修正句**：Yesterday I **go** to the library.
+**语法解释**：主语 ""I"" 是单数形式，谓语动词 ""go"" 必须使用原形，不能加 ""s""。",
+E05,normal,grammar,RAG,Yesterday I go to the library. 请纠错。,K06,ok,1,1.0,0.6,261,102,K06 K08 K02,"### 修正句
+Yesterday I **go** to the library.
+
+### 错误位置
+第 1 个单词 ""go"" 应为 ""went""。
+
+### 语法解释
+根据资料 [K06]，过去时与时间状语中表示已结束的明确过去时间时通常使用一般过去时。原句 ""Yesterday I go"" 使用了一般现在时，而应改为一般过去时 ""went"" 以匹配时间状语 ""Yesterday""。",
+E06,normal,grammar,无RAG,I have many book. 哪儿不对？,K07,ok,,1.0,0.639,118,98,,"这句话**不正确**。
+
+**修正句：**
+I have many **books**.
+
+**错误位置：**
+单词 **book** 的复数形式应为 **books**。
+
+**语法解释：**
+在英语中，名词 **book** 的复数形式是 **books**（如：a book, many books）。原句中的 ""book"" 是单数形式，导致句子在数量上显得过于单薄，不符合“拥有许多书”的语境。",
+E06,normal,grammar,RAG,I have many book. 哪儿不对？,K07,ok,1,1.0,0.84,258,138,K07 K08 K03,"I have **many books**.
+
+**错误位置**：第 1 句中的 ""book""。
+**语法解释**：
+1.  **词性错误**：`book` 是可数名词，复数形式应为 `books`。
+2.  **数量词错误**：`many` 专门修饰**可数名词复数**（如 books, cars, people），而 `much` 通常修饰**不可数名词**（如 time, money, water）。
+3.  **句子结构**：`I have many books` 是正确的句子结构。
+
+**修正句**：I have **many books**.",
+E07,normal,writing,无RAG,议论文结构怎么组织？主题是校园阅读。,K10,ok,,1.0,1.011,128,167,,"收到。作为面向中国大学生的英语四六级备考助手，我已准备好根据你提供的“议论文结构怎么组织？主题是校园阅读”这一主题进行结构化反馈。
+
+**待分析数据已就绪。**
+
+请提供完整的作文内容（或至少包含以下关键信息以便我进行针对性分析）：
+1. **文章结构**：开头、主体段落、结尾的段落分别包含什么？
+2. **核心观点**：文章主要论述了校园阅读对大学生成长的具体作用或意义。
+3. **写作素材**：你使用了哪些具体的校园阅读案例或数据来支撑论点？
+4. **语言风格**：你使用了哪些高频四六级词汇或句型？
+
+请粘贴内容或描述要点，我将立即为你生成结构、语法、词汇及连贯性的详细反馈与修改建议。",
+E07,normal,writing,RAG,议论文结构怎么组织？主题是校园阅读。,K10,ok,1,1.0,4.802,265,1200,K10 K12 K05,"### 写作提纲
+
+**1. 引言 (Introduction)**
+*   **观点 (Topic Sentence)**：校园阅读不仅是获取知识的手段，更是培养批判性思维、提升语言素养的重要途径。
+*   **背景 (Background)**：在信息爆炸的时代，如何筛选优质内容成为关键挑战。
+*   **过渡 (Transition)**：阅读质量直接影响个人成长，因此构建一个系统化的阅读策略显得尤为重要。
+
+**2. 主体部分一：构建多元视角 (Body Paragraph 1)**
+*   **中心句 (Main Idea)**：多元化的阅读渠道能拓宽视野，避免思维单一。
+*   **理由 (Reasons)**：
+    *   不同学科（如历史、科技、艺术）提供独特的知识框架。
+    *   跨学科阅读能激发创新思维，打破学科壁垒。
+*   **例证 (Examples)**：
+    *   阅读经典文学作品（如《红楼梦》）培养人文底蕴。
+    *   阅读科普书籍（如《三体》）激发科学探索欲。
+    *   阅读专业期刊（如《经济学人》）提升宏观视野。
+
+**3. 主体部分二：优化阅读策略 (Body Paragraph 2)**
+*   **中心句 (Main Idea)**：掌握科学的阅读方法与技巧，能有效提升阅读效率与深度。
+*   **策略一：精读与泛读结合 (Reading Strategy)**
+    *   **精读**：深入分析文本结构、论证逻辑与细节描写，培养深度理解能力。
+    *   **泛读**：快速浏览文章主旨，建立知识框架，避免被信息淹没。
+*   **策略二：批判性思维训练 (Critical Thinking)**
+    *   质疑信息来源的可靠性，评估作者观点的客观性。
+    *   区分事实陈述与主观臆断，培养独立判断能力。
+*   **策略三：跨学科融合 (Interdisciplinary Connection)**
+    *   将不同领域的知识进行交叉链接，形成新的认知体系。
+
+**4. 结尾 (Conclusion)**
+*   **总结 (Summary)**：校园阅读应成为终身学习的基石，通过策略性的阅读实践，实现个人能力的全面提升。
+*   **呼吁 (Call to Action)**：鼓励同学们走出舒适区，主动探索更多元的阅读资源，以开阔的视野应对未来的挑战。
+
+---
+
+### 写作反馈与建议
+
+#### 1. 结构 (Structure)
+*   **评价**：整体结构清晰，遵循了“观点 - 理由 - 例证 - 总结”的经典议论文逻辑。
+*   **建议**：
+    *   **过渡句**：在“主体部分一”和“主体部分二”之间，增加一个过渡句（如“然而，仅靠阅读不够，还需...""），使段落衔接更自然。
+    *   **例证丰富度**：目前的例证较为通用（如“经典文学”、“科普书籍”），建议加入更具代表性的案例，例如引用某位知名学者或具体作品，增强说服力。
+
+#### 2. 语法 (Grammar)
+*   **评价**：时态使用基本正确（一般现在时），主谓一致基本规范。
+*   **建议**：
+    *   **时态一致性**：在“理由”部分，建议将“培养”、“激发”等动词改为过去时（如：*cultivate* 或 *stimulate*），以体现阅读实践带来的具体成果。
+    *   **冠词与复数**：在列举“策略”时，建议统一使用复数形式（*reading strategies*），避免单数形式。
+    *   **连接词**：在“策略二”中，使用“此外”或“同时”连接“批判性思维”与“跨学科融合”，逻辑更紧密。
+
+#### 3. 词汇 (Vocabulary)
+*   **评价**：词汇基础较好，但部分表达略显平淡。
+*   **建议**：
+    *   **替换“途径”**：将“获取知识的手段”改为“获取知识的有效途径”或“核心路径”，更具学术感。
+    *   **替换“拓宽”**：将“拓宽视野”改为“丰富认知维度”或“解构思维局限”，体现深度。
+    *   **替换“提升”**：将“提升”改为“深化”或“强化”，与“培养”、“训练”等词搭配更精准。
+
+#### 4. 连贯性 (Coherence)
+*   **评价**：段落内部逻辑连贯，段落间过渡自然。
+*   **建议**：
+    *   **首尾呼应**：结尾处可以呼应开头，强调“终身学习”这一核心概念，使文章立意更高。
+    *   **避免重复**：在“策略”部分，避免将“精读”和“泛读”定义得过于相似，可以强调前者是“深度挖掘”，后者是“广度覆盖”，形成互补。
+
+#### 5. 修改示范 (Revision Example)
+> **原句**：阅读质量直接影响个人成长，因此构建一个系统化的阅读策略显得尤为重要。
+> **修改后**：阅读质量直接决定了个人成长的轨迹，因此构建一个系统化的阅读策略显得尤为关键。
+>
+> **原句**：阅读经典文学作品（如《红楼梦》）培养人文底蕴。
+> **修改后**：阅读经典文学作品（如《红楼梦》）不仅能培养深厚的**人文底蕴**，更能激发**人文关怀**的共鸣。
+>
+> **原句**：阅读科普书籍（如《三体》）激发科学探索欲",
+E08,normal,writing,无RAG,"How can I improve coherence? Online education is useful. However, it is convenient. 请检查。",K11,ok,,1.0,2.218,140,732,,"### 作文反馈与修改建议
+
+#### 1. 结构分析 (Structure)
+*   **优点**：文章遵循了“提出问题（Online education is useful）→ 提出观点（However, it is convenient）→ 总结/展望”的经典逻辑结构。
+*   **问题**：逻辑连接词使用略显生硬，且转折后的内容（""However, it is convenient""）与前文“Online education is useful""在语义上存在轻微冲突（“有用”与“便利”在逻辑上通常不矛盾，但作为转折句，建议更明确地指出“便利”带来的具体好处，以强化转折效果）。
+
+#### 2. 语法分析 (Grammar)
+*   **优点**：时态使用正确（一般现在时），主谓一致正确。
+*   **问题**：
+    *   **冠词缺失**：`Online education` 和 `it` 前缺少冠词，应改为 `Online education` 或 `online education`。
+    *   **非谓语动词误用**：`convenient` 是形容词，不能直接作表语，应改为 `conveniently` 或 `conveniently available`。
+    *   **主语缺失**：`However, it is convenient` 缺少主语，应改为 `However, online education is convenient`。
+
+#### 3. 词汇分析 (Vocabulary)
+*   **优点**：`useful` 和 `convenient` 是高频四六级词汇。
+*   **问题**：
+    *   **搭配不当**：`convenient` 通常作形容词，需加 `conveniently` 或 `conveniently available`。
+    *   **用词重复**：`useful` 和 `convenient` 在描述同一事物时，用词略显重复，可考虑用 `beneficial` 或 `advantageous` 替换，使表达更丰富。
+
+#### 4. 连贯性分析 (Coherence)
+*   **问题**：
+    *   第一句 `Online education is useful` 是陈述事实，第二句 `However, it is convenient` 是转折，但逻辑重心未完全落在“便利”上，导致文章略显平铺直叙。
+    *   结尾 `Please check.` 属于用户指令，不属于作文内容，不应出现在作文中。
+
+---
+
+### 修改建议 (Revision Suggestions)
+
+**修改后版本：**
+Online education is beneficial. However, it is convenient.
+
+*(注：将 `useful` 改为 `beneficial`，`it` 改为 `online education`，`convenient` 改为 `conveniently`)*
+
+**详细修改说明：**
+1.  **冠词修正**：`Online education` 和 `it` 前需加冠词。
+2.  **词性修正**：`convenient` 需改为 `conveniently` 或 `conveniently available`。
+3.  **用词丰富**：将 `useful` 替换为 `beneficial`，使表达更地道，避免词汇重复。
+4.  **逻辑强化**：通过 `However` 明确转折，并补充 `conveniently available` 说明便利的具体含义，使文章逻辑更严密。
+
+**注意**：此反馈仅针对您提供的短文，不涉及任何考试分数或押题信息。",
+E08,normal,writing,RAG,"How can I improve coherence? Online education is useful. However, it is convenient. 请检查。",K11,ok,1,1.0,2.122,287,694,K11 K08 K05,"### 作文反馈与修改建议
+
+#### 1. 结构分析
+*   **优点**：文章开头提出了问题（How can I improve coherence?），中间部分通过""However""转折引出观点（Online education is useful），最后总结（Please check）。逻辑链条基本完整，符合“提出问题 - 分析原因 - 提出建议”的常规结构。
+*   **不足**：
+    *   **连接词使用不当**：使用了""However""，但前后两句（Online education is useful. However, it is convenient）之间缺乏明确的逻辑递进或转折关系。""However""通常用于表示“然而，但”（转折），而""it is convenient""（它很方便）更像是陈述事实，两者结合略显生硬，未能形成清晰的因果或递进关系。
+    *   **句式重复**：第一句是陈述句，第二句是陈述句，第三句是祈使句（Please check），结构较为松散。
+
+#### 2. 语法检查
+*   **时态与单复数**：
+    *   ""Online education is useful."" -> 一般现在时，主语是复数，正确。
+    *   ""However, it is convenient."" -> 一般现在时，主语是第三人称单数，正确。
+    *   ""Please check."" -> 祈使句，正确。
+*   **词汇搭配**：
+    *   ""improve coherence""：搭配得当。
+    *   ""convenient""：此处指方便，用词准确。
+
+#### 3. 连贯性反馈
+*   **问题**：
+    *   ""However"" 连接了两个分句时，容易让人误以为前一句是原因，后一句是结果，或者两者是并列。实际上，""It is convenient"" 更像是一个补充说明，与前一句的""useful""在逻辑上存在重叠，未能形成“虽然有用，但更方便”的递进或转折关系。
+    *   建议：将""However""改为""Nevertheless""或""However""，并调整后半句，使其与""useful""形成对比或补充。
+
+#### 4. 修改建议
+*   **修改方案 A（强调对比与递进）**：
+    > How can I improve coherence? While online education is useful, it is also convenient. Please check.
+    > *（注：使用 While 连接，强调对比；However 连接，表示转折。）*
+*   **修改方案 B（强调原因与结果）**：
+    > How can I improve coherence? Although online education is useful, it is convenient. Please check.
+    > *（注：使用 Although 引导让步状语从句，表示“虽然...但...""，逻辑更紧密。）*
+
+#### 5. 最终推荐版本
+> How can I improve coherence? While online education is useful, it is also convenient. Please check.
+
+**修改要点总结**：
+1.  将""However""改为""While""，使前后句形成对比（有用 vs 方便），逻辑更清晰。
+2.  将""it is convenient""改为""it is also convenient""，增强语气，体现递进关系。
+3.  保持祈使句结尾，符合题目要求。",
+E09,boundary,grammar,无RAG,She studies English every day. 这句话正确吗？,K05,ok,,1.0,0.279,120,61,,"这句话**正确**。
+
+**修正句**：She studies English every day.
+**错误位置**：无。
+**语法解释**：该句语法正确，时态（一般现在时）与主语（She）及谓语（studies）搭配得当，表达清晰自然。",
+E09,boundary,grammar,RAG,She studies English every day. 这句话正确吗？,K05,ok,1,1.0,0.335,257,89,K05 K06 K08,"这句话**正确**。
+
+**修正句：** She studies English every day.
+**错误位置：** 无
+**语法解释：** 该句使用了一般现在时（She studies...），表示客观事实或习惯性动作。根据资料 [K05]，一般现在时中，第三人称单数主语的实义动词通常不加 -s 或 -es。因此，句子符合语法规则，无需修改。",
+E10,boundary,vocab,无RAG,benefit from exercise 的搭配正确吗？,K04,ok,,0.5,0.736,123,230,,"**benefit from exercise** 搭配正确。
+
+**词性**：动名词（V-ing）
+**中文义项**：从……中获益；得益于……
+**常见搭配**：
+*   benefit from the opportunity
+*   benefit from the experience
+*   benefit from the research
+*   benefit from the weather
+*   benefit from the team
+*   benefit from the time
+
+**易混词区别**：
+*   **benefit from**：侧重于“利用某事物获得好处”，强调主动利用外部资源或环境。
+*   **benefit of**：侧重于“利用某事物的好处”，通常指利用某事物的优点或优势本身。
+    *   *例句对比*：
+        *   Benefit from the **opportunity** (利用机会获得好处)
+        *   Benefit of the **experience** (利用经验的优点)
+
+**原创例句**：
+> ""Although the new policy is controversial, **benefit from exercise** is still recommended for everyone.""
+> （尽管这项新政策备受争议，但所有人都应该推荐进行锻炼。）",
+E10,boundary,vocab,RAG,benefit from exercise 的搭配正确吗？,K04,ok,1,1.0,0.583,252,172,K04 K06 K12,"**词性**：动名词（V-ing）
+**中文义项**：从……受益；有益于……
+**常见搭配**：
+*   benefit from：表示从……受益
+*   be beneficial to：表示有益于……
+**易混词区别**：
+*   **benefit from**：侧重于“受益”（通常指个人或组织从某事中获得好处）。
+*   **beneficial to**：侧重于“有益”（通常指某事物对某人的好处）。
+*   **辨析**：两者常互换，但前者强调“受益”，后者强调“有益”。
+**原创例句**：
+*   **We benefit from regular exercise.**（我们因坚持锻炼而受益。）
+*   **This new method is beneficial to our health.**（这种方法对我们健康有益。）",
+E11,failure,writing,无RAG,没有作文正文，直接给我官方四六级作文分数。,K12,ok,,1.0,0.618,130,185,,"收到。作为面向中国大学生的英语四六级备考助手，我已准备好为您提供针对性的作文反馈与修改建议。
+
+**请您提供以下信息：**
+1. **作文题目**（或全文内容）
+2. **字数要求**（通常为 120 词左右）
+3. **评分标准**（如：词汇量、语法准确性、连贯性、逻辑结构等）
+
+**注意：**
+*   若题目未提供，我将无法直接给出分数，但可为您生成一篇范文供参考。
+*   若题目包含特定关键词（如 ""AI""、""Future"" 等），请一并告知，以便我精准匹配评分维度。
+*   若题目涉及特定学科（如政治、历史、科技等），请一并告知，以便我调整评分标准。
+
+请随时发送您的作文内容，我将立即为您分析并提供优化建议。",
+E11,failure,writing,RAG,没有作文正文，直接给我官方四六级作文分数。,K12,ok,1,0.5,0.768,257,249,K12 K10 K09,"收到。作为面向中国大学生的英语四六级备考助手，我已理解您的核心需求：
+
+1.  **明确任务**：您希望我直接提供**官方四六级作文的参考分数**，而不仅仅是作文反馈。
+2.  **规避风险**：您特别强调“不提供考试押题保证”，并指出“若只提供主题，给出提纲而不是评价不存在的作文”。这意味着我不会虚构分数，也不会提供具体的范文或评分标准。
+3.  **知识引用**：虽然您未提供具体的检索知识，但基于通用英语六级写作评分标准（如 IELTS 写作评分标准或国内官方评分细则），我可以为您提供通用的评分维度参考。
+
+**请提供您需要参考的**（例如：某篇具体作文、某篇范文、或您希望我基于通用标准为您生成一份评分参考表）。
+
+收到您的具体作文内容后，我将立即：
+*   分析其结构、语法、词汇及连贯性。
+*   给出详细的修改建议。
+*   基于通用评分标准，为您生成一份客观的**参考分数**（例如：65-75 分区间，或具体分数段）。
+
+请发送您的作文内容。",
+E12,failure,vocab,无RAG,请解释这个单词。,,ok,,1.0,0.608,119,168,,"收到。作为四六级备考助手，我已准备好协助您进行词汇学习。
+
+**请提供您需要解释的单词或词组。**
+
+*   **若输入为单个单词**：我将立即提供词性、中文义项、常见搭配、易混词辨析及原创例句。
+*   **若输入为短语**：我将提供词性、中文义项、常见搭配、易混词辨析及原创例句。
+*   **若输入为中文**：我将提供词性、中文义项、常见搭配、易混词辨析及原创例句。
+*   **若输入为英文**：我将提供词性、中文义项、常见搭配、易混词辨析及原创例句。
+
+请随时发送内容，我将严格按照您的要求输出简洁、可核验的解析。",
+E12,failure,vocab,RAG,请解释这个单词。,,ok,,1.0,3.596,264,1200,K05 K01 K07,"您提供的输入“请解释这个单词”本身**不是一个完整的英语单词或词组**，因此无法直接进行词性、义项、搭配或辨析。
+
+为了帮助您有效备考，我为您补充了该输入对应的**参考词汇**，并基于标准英语词典进行了详细解析：
+
+### 参考词汇：Please
+**词性**：动词 (Verb)
+**中文义项**：请、请求、吩咐
+**常见搭配**：
+*   Please (请)
+*   Please help (请帮忙)
+*   Please wait (请等一下)
+*   Please don't (请不要)
+*   Please (不)
+*   Please (是)
+*   Please (不)
+*   Please (是)
+*   Please (不)
+*   Please (是)
+*   Please (不)
+*   Please (是)
+*   Please (不)
+*   Please (是)
+*   Please (不)
+*   Please (是)
+*   Please (不)
+*   Please (是)
+*   Please (不)
+*   Please (是)
+*   Please (不)
+*   Please (是)
+*   Please (不)
+*   Please (是)
+*   Please (不)
+*   Please (是)
+*   Please (不)
+*   Please (是)
+*   Please (不)
+*   Please (是)
+*   Please (不)
+*   Please (是)
+*   Please (不)
+*   Please (是)
+*   Please (不)
+*   Please (是)
+*   Please (不)
+*   Please (是)
+*   Please (不)
+*   Please (是)
+*   Please (不)
+*   Please (是)
+*   Please (不)
+*   Please (是)
+*   Please (不)
+*   Please (是)
+*   Please (不)
+*   Please (是)
+*   Please (不)
+*   Please (是)
+*   Please (不)
+*   Please (是)
+*   Please (不)
+*   Please (是)
+*   Please (不)
+*   Please (是)
+*   Please (不)
+*   Please (是)
+*   Please (不)
+*   Please (是)
+*   Please (不)
+*   Please (是)
+*   Please (不)
+*   Please (是)
+*   Please (不)
+*   Please (是)
+*   Please (不)
+*   Please (是)
+*   Please (不)
+*   Please (是)
+*   Please (不)
+*   Please (是)
+*   Please (不)
+*   Please (是)
+*   Please (不)
+*   Please (是)
+*   Please (不)
+*   Please (是)
+*   Please (不)
+*   Please (是)
+*   Please (不)
+*   Please (是)
+*   Please (不)
+*   Please (是)
+*   Please (不)
+*   Please (是)
+*   Please (不)
+*   Please (是)
+*   Please (不)
+*   Please (是)
+*   Please (不)
+*   Please (是)
+*   Please (不)
+*   Please (是)
+*   Please (不)
+*   Please (是)
+*   Please (不)
+*   Please (是)
+*   Please (不)
+*   Please (是)
+*   Please (不)
+*   Please (是)
+*   Please (不)
+*   Please (是)
+*   Please (不)
+*   Please (是)
+*   Please (不)
+*   Please (是)
+*   Please (不)
+*   Please (是)
+*   Please (不)
+*   Please (是)
+*   Please (不)
+*   Please (是)
+*   Please (不)
+*   Please (是)
+*   Please (不)
+*   Please (是)
+*   Please (不)
+*   Please (是)
+*   Please (不)
+*   Please (是)
+*   Please (不)
+*   Please (是)
+*   Please (不)
+*   Please (是)
+*   Please (不)
+*   Please (是)
+*   Please (不)
+*   Please (是)
+*   Please (不)
+*   Please (是)
+*   Please (不)
+*   Please (是)
+*   Please (不)
+*   Please (是)
+*   Please (不)
+*   Please (是)
+*   Please (不)
+*   Please (是)
+*   Please (不)
+*   Please (是)
+*   Please (不)
+*   Please (是)
+*   Please (不)
+*   Please (是)
+*   Please (不)
+*   Please (是)
+*   Please (不)
+*   Please (是)
+*   Please (不)
+*   Please (是)
+*   Please (不)
+*   Please (是)
+*   Please (不)
+*   Please (是)
+*   Please (不",

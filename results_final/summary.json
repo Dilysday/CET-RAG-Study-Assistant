@@ -1,0 +1,25 @@
+{
+  "model": "qwen3.5:0.8b-course",
+  "results": [
+    {
+      "mode": "无RAG",
+      "samples": 20,
+      "service_success_rate": 1.0,
+      "keyword_coverage": 0.8,
+      "retrieval_hit_rate": null,
+      "mean_latency_s": 1.4066,
+      "mean_input_tokens": 125.5,
+      "mean_output_tokens": 306.85
+    },
+    {
+      "mode": "RAG",
+      "samples": 20,
+      "service_success_rate": 1.0,
+      "keyword_coverage": 0.9,
+      "retrieval_hit_rate": 1.0,
+      "mean_latency_s": 1.4196,
+      "mean_input_tokens": 266.05,
+      "mean_output_tokens": 390.3
+    }
+  ]
+}

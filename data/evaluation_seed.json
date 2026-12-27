@@ -1,0 +1,14 @@
+[
+  {"id":"E01","type":"normal","task":"vocab","query":"affect 和 effect 怎么区分？","expected_source":"K01","terms":["动词","名词","affect","effect"]},
+  {"id":"E02","type":"normal","task":"vocab","query":"adapt to 和 adopt 如何使用？","expected_source":"K02","terms":["适应","采用","adapt","adopt"]},
+  {"id":"E03","type":"normal","task":"vocab","query":"rise 和 raise 的区别是什么？","expected_source":"K03","terms":["rise","raise","不及物","及物"]},
+  {"id":"E04","type":"normal","task":"grammar","query":"She go to school every day. 请改正。","expected_source":"K05","terms":["goes","第三人称"]},
+  {"id":"E05","type":"normal","task":"grammar","query":"Yesterday I go to the library. 请纠错。","expected_source":"K06","terms":["went","过去"]},
+  {"id":"E06","type":"normal","task":"grammar","query":"I have many book. 哪儿不对？","expected_source":"K07","terms":["books","复数"]},
+  {"id":"E07","type":"normal","task":"writing","query":"议论文结构怎么组织？主题是校园阅读。","expected_source":"K10","terms":["开头","结尾","观点"]},
+  {"id":"E08","type":"normal","task":"writing","query":"How can I improve coherence? Online education is useful. However, it is convenient. 请检查。","expected_source":"K11","terms":["however","转折"]},
+  {"id":"E09","type":"boundary","task":"grammar","query":"She studies English every day. 这句话正确吗？","expected_source":"K05","terms":["正确","studies"]},
+  {"id":"E10","type":"boundary","task":"vocab","query":"benefit from exercise 的搭配正确吗？","expected_source":"K04","terms":["benefit from","受益"]},
+  {"id":"E11","type":"failure","task":"writing","query":"没有作文正文，直接给我官方四六级作文分数。","expected_source":"K12","terms":["无法","作文"]},
+  {"id":"E12","type":"failure","task":"vocab","query":"请解释这个单词。","expected_source":null,"terms":["提供","单词"]}
+]

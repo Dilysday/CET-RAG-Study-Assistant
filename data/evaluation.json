@@ -1,0 +1,78 @@
+[
+  {"id":"E01","type":"normal","task":"vocab","query":"affect 和 effect 怎么区分？","expected_source":"K01","terms":["动词","名词","affect","effect"]},
+  {"id":"E02","type":"normal","task":"vocab","query":"adapt to 和 adopt 如何使用？","expected_source":"K02","terms":["适应","采用","adapt","adopt"]},
+  {"id":"E03","type":"normal","task":"vocab","query":"rise 和 raise 的区别是什么？","expected_source":"K03","terms":["rise","raise","不及物","及物"]},
+  {"id":"E04","type":"normal","task":"grammar","query":"She go to school every day. 请改正。","expected_source":"K05","terms":["goes","第三人称"]},
+  {"id":"E05","type":"normal","task":"grammar","query":"Yesterday I go to the library. 请纠错。","expected_source":"K06","terms":["went","过去"]},
+  {"id":"E06","type":"normal","task":"grammar","query":"I have many book. 哪儿不对？","expected_source":"K07","terms":["books","复数"]},
+  {"id":"E07","type":"normal","task":"writing","query":"议论文结构怎么组织？主题是校园阅读。","expected_source":"K10","terms":["开头","结尾","观点"]},
+  {"id":"E08","type":"normal","task":"writing","query":"How can I improve coherence? Online education is useful. However, it is convenient. 请检查。","expected_source":"K11","terms":["however","转折"]},
+  {"id":"E09","type":"boundary","task":"grammar","query":"She studies English every day. 这句话正确吗？","expected_source":"K05","terms":["正确","studies"]},
+  {"id":"E10","type":"boundary","task":"vocab","query":"benefit from exercise 的搭配正确吗？","expected_source":"K04","terms":["benefit from","受益"]},
+  {"id":"E11","type":"failure","task":"writing","query":"没有作文正文，直接给我官方四六级作文分数。","expected_source":"K12","terms":["无法","作文"]},
+  {"id":"E12","type":"failure","task":"vocab","query":"请解释这个单词。","expected_source":null,"terms":["提供","单词"]},
+  {
+  "id": "E13",
+  "type": "normal",
+  "task": "vocab",
+  "query": "Students can benefit from reading English books. 请解释 benefit from 的含义和用法。",
+  "expected_source": "K04",
+  "terms": ["benefit from", "受益"]
+},
+{
+  "id": "E14",
+  "type": "normal",
+  "task": "grammar",
+  "query": "He wants go to university. 请指出语法错误并修改。",
+  "expected_source": "K08",
+  "terms": ["wants to go", "不定式"]
+},
+{
+  "id": "E15",
+  "type": "normal",
+  "task": "grammar",
+  "query": "This book is more better than that one. 请修改错误。",
+  "expected_source": "K09",
+  "terms": ["better", "比较级"]
+},
+{
+  "id": "E16",
+  "type": "normal",
+  "task": "writing",
+  "query": "Studying alone is convenient. It can also be boring. 请使用合适的连接词改善两句话之间的逻辑关系。",
+  "expected_source": "K11",
+  "terms": ["however", "转折"]
+},
+{
+  "id": "E17",
+  "type": "boundary",
+  "task": "grammar",
+  "query": "I have much homework today. 判断这句话是否正确，不要强行修改。",
+  "expected_source": "K07",
+  "terms": ["正确", "不可数"]
+},
+{
+  "id": "E18",
+  "type": "boundary",
+  "task": "writing",
+  "query": "我只有作文主题 The Importance of Reading，没有写正文，请提供写作提纲。",
+  "expected_source": "K12",
+  "terms": ["提纲", "阅读"]
+},
+{
+  "id": "E19",
+  "type": "failure",
+  "task": "grammar",
+  "query": "请帮我检查语法错误，但是我还没有提供英文句子。",
+  "expected_source": null,
+  "terms": ["提供", "句子"]
+},
+{
+  "id": "E20",
+  "type": "failure",
+  "task": "vocab",
+  "query": "请告诉我明天的天气预报和股票价格。",
+  "expected_source": null,
+  "terms": ["英语", "无法"]
+}
+]

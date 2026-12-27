@@ -1,0 +1,14 @@
+[
+  {"id":"K01","task":"vocab","title":"affect 与 effect","keywords":"affect effect 影响 区别 词性","text":"affect 通常为动词，意为影响；effect 通常为名词，意为结果或影响。例：Sleep affects concentration. The effect was noticeable."},
+  {"id":"K02","task":"vocab","title":"adapt 与 adopt","keywords":"adapt adopt 区别 适应 采用","text":"adapt 表示适应或改编，常用 adapt to；adopt 表示采纳、采用或收养。例：Students adapt to new routines. The school adopts a new policy."},
+  {"id":"K03","task":"vocab","title":"rise 与 raise","keywords":"rise raise 上升 提高 不及物 及物","text":"rise 通常不及物，表示自身上升；raise 通常及物，后接被提高的对象。例：Prices rise. They raise prices."},
+  {"id":"K04","task":"vocab","title":"benefit 搭配","keywords":"benefit from be beneficial to 好处 受益","text":"benefit from 表示从……受益；be beneficial to 表示有益于……。例：We benefit from exercise."},
+  {"id":"K05","task":"grammar","title":"主谓一致","keywords":"subject verb agreement he she it every student goes go 主谓一致 第三人称单数","text":"一般现在时中，第三人称单数主语的实义动词通常加 -s 或 -es。例：She studies English every day."},
+  {"id":"K06","task":"grammar","title":"过去时与时间状语","keywords":"yesterday last week past tense went go 过去时 昨天","text":"表示已结束的明确过去时间时通常使用一般过去时。例：Yesterday I went to the library."},
+  {"id":"K07","task":"grammar","title":"可数名词与复数","keywords":"many much countable books book 可数名词 复数","text":"many 修饰可数名词复数，much 通常修饰不可数名词。例：many books、much time。"},
+  {"id":"K08","task":"grammar","title":"动词不定式","keywords":"want to do infinitive want go wants want going 不定式","text":"want 常接带 to 的动词不定式表达想做某事。例：I want to improve my English."},
+  {"id":"K09","task":"grammar","title":"比较级","keywords":"comparative than more better good 比较级 than","text":"比较两个对象时可用比较级加 than；good 的比较级为 better，通常不能说 more better。"},
+  {"id":"K10","task":"writing","title":"议论文结构","keywords":"essay structure introduction body conclusion argument 写作 作文 结构 议论文","text":"短篇议论文可采用引入观点、主体理由与例证、结尾总结的结构；每一主体段围绕清楚的中心句展开。"},
+  {"id":"K11","task":"writing","title":"段落逻辑与衔接","keywords":"coherence however therefore moreover example transition 连贯 衔接 连接词","text":"连接词应表达真实逻辑关系：however 表转折，therefore 表因果结果，moreover 表递进。避免无关堆砌连接词。"},
+  {"id":"K12","task":"writing","title":"作文反馈边界","keywords":"score evaluate writing draft rubric no text 作文 评分 正式分数 信息不足 主题","text":"没有完整作文时只能给写作提纲或建议，不能做完整的作文质量评价。练习反馈不等同于官方考试评分。"}
+]
