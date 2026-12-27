@@ -5,7 +5,13 @@
   {"id":"K04","task":"vocab","title":"benefit 搭配","keywords":"benefit from be beneficial to 好处 受益","text":"benefit from 表示从……受益；be beneficial to 表示有益于……。例：We benefit from exercise."},
   {"id":"K05","task":"grammar","title":"主谓一致","keywords":"subject verb agreement he she it every student goes go 主谓一致 第三人称单数","text":"一般现在时中，第三人称单数主语的实义动词通常加 -s 或 -es。例：She studies English every day."},
   {"id":"K06","task":"grammar","title":"过去时与时间状语","keywords":"yesterday last week past tense went go 过去时 昨天","text":"表示已结束的明确过去时间时通常使用一般过去时。例：Yesterday I went to the library."},
-  {"id":"K07","task":"grammar","title":"可数名词与复数","keywords":"many much countable books book 可数名词 复数","text":"many 修饰可数名词复数，much 通常修饰不可数名词。例：many books、much time。"},
+  {
+  "id": "K07",
+  "task": "grammar",
+  "title": "可数名词与不可数名词",
+  "keywords": "many much countable uncountable books book homework information advice 可数名词 不可数名词 复数",
+  "text": "many 修饰可数名词复数，much 修饰不可数名词。homework、information、advice、water、time 通常为不可数名词，不能直接添加复数词尾 s。正确表达：many books、much homework、much information、much time。例如 I have much homework today. 该句语法正确，无需强行修改；I have a lot of homework today. 也是正确表达。"
+},
   {"id":"K08","task":"grammar","title":"动词不定式","keywords":"want to do infinitive want go wants want going 不定式","text":"want 常接带 to 的动词不定式表达想做某事。例：I want to improve my English."},
   {"id":"K09","task":"grammar","title":"比较级","keywords":"comparative than more better good 比较级 than","text":"比较两个对象时可用比较级加 than；good 的比较级为 better，通常不能说 more better。"},
   {"id":"K10","task":"writing","title":"议论文结构","keywords":"essay structure introduction body conclusion argument 写作 作文 结构 议论文","text":"短篇议论文可采用引入观点、主体理由与例证、结尾总结的结构；每一主体段围绕清楚的中心句展开。"},
